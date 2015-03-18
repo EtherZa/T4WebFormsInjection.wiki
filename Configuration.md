@@ -1,0 +1,32 @@
+# Configuration
+Settings are configured in the *T4WebFormsInjection.tt.settings.xml* file.
+
+### Container constructor format
+The value is a format to be applied to each of the constructors parameters. There is only one place holder and it will be replaced with the full name of the type to be injected.
+
+##### Example
+    <ContainerConstructorFormat>ObjectFactory.GetInstance<{0}>()</ContainerConstructorFormat>
+
+### IncludedTypes
+Types to include in the filter when generating parameterless constructors.
+
+##### Example
+    <IncludedTypes>
+      <Type>System.Web.UI.Page</Type>
+      <Type>System.Web.UI.UserControl</Type>
+      <Type>System.Web.IHttpHandler</Type>
+      <Type>System.Web.IHttpModule</Type>
+    </IncludedTypes>
+
+### Split into multiple files
+Split the generated template into multiple files - one per namespace.
+
+##### Example
+    <SplitIntoMultipleFiles>True</SplitIntoMultipleFiles>
+
+### Include documentation
+Generate StyleCop compliant documentation for the new parameterless constructors.
+
+##### Example
+    <IncludeDocumentation>True</IncludeDocumentation>
+
