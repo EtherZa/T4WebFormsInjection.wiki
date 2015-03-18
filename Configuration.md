@@ -4,7 +4,7 @@ Settings are configured in the *T4WebFormsInjection.tt.settings.xml* file.
 The value is a format to be applied to each of the constructors parameters. There is only one place holder and it will be replaced with the full name of the type to be injected.
 
 ##### Example
-    <ContainerConstructorFormat>ObjectFactory.GetInstance<{0}>()</ContainerConstructorFormat>
+    <ContainerConstructorFormat>ObjectFactory.GetInstance&lt;{0}&gt;()</ContainerConstructorFormat>
 
 ### IncludedTypes
 Types to include in the filter when generating parameterless constructors.
