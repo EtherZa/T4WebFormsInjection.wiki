@@ -1,4 +1,3 @@
-# Configuration
 Settings are configured in the *T4WebFormsInjection.tt.settings.xml* file.
 
 ### Container constructor format
