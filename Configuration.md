@@ -11,6 +11,7 @@ Types to include in the filter when generating parameterless constructors.
 
 ##### Example
     <IncludedTypes>
+      <Type>System.Web.UI.MasterPage</Type>
       <Type>System.Web.UI.Page</Type>
       <Type>System.Web.UI.UserControl</Type>
       <Type>System.Web.IHttpHandler</Type>
