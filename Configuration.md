@@ -30,3 +30,8 @@ Generate StyleCop compliant documentation for the new parameterless constructors
 ##### Example
     <IncludeDocumentation>True</IncludeDocumentation>
 
+### Output registration list
+Generate class **T4WebFormsInjection** with property **RegisteredTypes** in the project's default namespace. The property returns an enumeration of all types that will be injected by T4WebFormsInjection. The type registration can then be confirmed against the IOC framework.
+
+##### Example
+    <OutputRegistrationList>True</OutputRegistrationList>
