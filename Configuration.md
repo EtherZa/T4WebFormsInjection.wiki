@@ -6,6 +6,12 @@ The value is a format to be applied to each of the constructors parameters. Ther
 ##### Example
     <ContainerConstructorFormat>ObjectFactory.GetInstance&lt;{0}&gt;()</ContainerConstructorFormat>
 
+### Container release format
+The value is a format to be applied to release each of the parameters once the target object has been finalized. Object disposal is the responsibility of the container.
+
+##### Example
+    <ContainerReleaseFormat>ObjectFactory.Release({0})</ContainerReleaseFormat>
+
 ### IncludedTypes
 Types to include in the filter when generating parameterless constructors.
 
